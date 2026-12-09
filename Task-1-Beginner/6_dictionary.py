@@ -29,8 +29,8 @@ partners_expenses ={
 "Miscellaneous": 900
 }
 
-print("\n", My_expenses)
-print("", partners_expenses)
+print("\n",My_expenses)
+print("",partners_expenses)
 My_total= sum(My_expenses.values())   # Total expenses for each of us
 partner_total = sum(partners_expenses.values())
 print("My Total Expenses: ",My_total)
@@ -54,4 +54,3 @@ for category in My_expenses:
 
 print("Category with the biggest difference:", biggest_category)
 print("Difference:", biggest_difference)
-
