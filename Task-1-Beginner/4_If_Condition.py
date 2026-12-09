@@ -2,7 +2,7 @@
 #------------------------
 
 #Program 1: BMI category
-'''Height = float(input("Enter your height in meters: "))
+Height = float(input("Enter your height in meters: "))
 Weight = int(input("Enter your weight in kilograms: "))
 BMI = Weight/Height**2
 if 18.5 <= BMI <=25:
@@ -12,7 +12,7 @@ elif BMI < 18.5:
 elif  25 < BMI <= 29:
     print("Overwwight")
 else:
-    print("Obesity")'''
+    print("Obesity")
 
 #Program 2: which country is a city in 
 Australia = ["Sydney", "Melbourne", "Brisbane", "Perth"]
