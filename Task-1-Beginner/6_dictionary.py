@@ -21,7 +21,7 @@ My_expenses = {
 "Activities": 3000,
 "Miscellaneous": 1000
 }
-partners_expenses ={
+partners_expenses = {
 "Hotel": 2000,
 "Food": 950,
 "Transportation": 800,
