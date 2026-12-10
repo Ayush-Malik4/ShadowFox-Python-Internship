@@ -1,2 +1,17 @@
 # ShadowFox-Python-Internship
 Python Development Internship tasks
+
+
+## Task 1: Beginner Level
+
+Completed 5 out of 9 topics (all programs under each topic):
+
+- **Variables** (`1_variables.py`): data type of pi, why `for` can't be a variable name, simple interest
+- **Numbers** (`2_numbers.py`): number formatting with `format`, area of a circular pond, speed in m/s
+- **Lists** (`3_lists.py`): Justice League list operations (add, move, replace, sort)
+- **If Condition** (`4_If_Condition.py`): BMI category, finding a city's country, comparing two cities
+- **Dictionary** (`6_dictionary.py`): name and length tuples, trip expenses comparison
+
+## How to Run
+
+Install Python 3, then run any file with `python filename.py`.
