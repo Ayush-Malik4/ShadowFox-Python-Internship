@@ -1,4 +1,4 @@
-# Intermidiate-Task 2 
+# Intermediate-Task 2 
 # HANGMAN GAME  
 #---------------
 
@@ -7,7 +7,7 @@ import random
 word_list = ["apple", "hangman", "shadow", "gaming", "crocodile", "dinosaur", "guitar", "keyboard", "mountain"]
 
 
-word_hints = {  # A dictionary to give hint to the player of the randam word 
+word_hints = {  # A dictionary to give hint to the player of the random word 
     "apple": "A fruit",
     "hangman": "The name of this game",
     "shadow": "Made when light is blocked",
@@ -78,6 +78,8 @@ hangman_stages = [
       |
 ========="""
 ]
+
+#The main body of game 
 def play_game():  
 
     random_word = random.choice(word_list)
@@ -110,7 +112,7 @@ def play_game():
             print("You already guessed that letter")
             if player_input not in random_word:
                 incorrect_guesses += 1
-                print("Wrong-Guess")
+                print("Wrong Guess")
                 print("attempts left = ", max_attempts - incorrect_guesses )
             continue
 
@@ -142,8 +144,9 @@ def play_game():
 
 # This  Reset the game state if chosen
 while True: 
-    play_game() #this calls the play_game() fuction 
+    play_game() #this calls the play_game() function 
     again = input("Do you want to play again? (yes/no) ").strip().lower()
     if again not in ("yes", "y"):
         print("Thanks for playing!")
         break
+       
