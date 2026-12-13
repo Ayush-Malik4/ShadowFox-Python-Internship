@@ -107,10 +107,10 @@ def play_game():
             print("Letters only.")
             continue
         if player_input in guessed_letters:
+            print("You already guessed that letter")
             if player_input not in random_word:
                 incorrect_guesses += 1
                 print("Wrong-Guess")
-                print("You already guessed that letter")
                 print("attempts left = ", max_attempts - incorrect_guesses )
             continue
 
