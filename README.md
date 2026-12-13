@@ -12,6 +12,10 @@ Completed 5 out of 9 topics (all programs under each topic):
 - **If Condition** (`4_If_Condition.py`): BMI category, finding a city's country, comparing two cities
 - **Dictionary** (`6_dictionary.py`): name and length tuples, trip expenses comparison
 
+## Task 2: Intermediate Level
+
+- **Hangman** (`Task-2-Intermediate/hangman.py`): text-based word guessing game with a hangman drawing, hints, input validation, and a play again option
+
 ## How to Run
 
 Install Python 3, then run any file with `python filename.py`.
