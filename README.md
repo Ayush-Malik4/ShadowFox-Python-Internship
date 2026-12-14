@@ -15,6 +15,8 @@ Completed 5 out of 9 topics (all programs under each topic):
 ## Task 2: Intermediate Level
 
 - **Hangman** (`Task-2-Intermediate/hangman.py`): text-based word guessing game with a hangman drawing, hints, input validation, and a play again option
+-  **Web Scraper** (`Task-2-Intermediate/web_scraper.py`): scrapes the ShadowFox website with `requests` and Beautiful Soup, extracts the page title, headings (`h1`, `h2`) and all links, saves them to a CSV file, and handles errors like timeouts, bad status codes and connection failures with `try`/`except`
+
 
 ## How to Run
 
