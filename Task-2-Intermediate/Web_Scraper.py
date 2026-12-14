@@ -50,7 +50,7 @@ try:
 
     with open(filepath, "w", newline="", encoding="utf-8") as f:
         writer = csv.writer(f)
-        writer.writerow(["type", "text", "url"])
+        writer.writerow(["TYPE", "TEXT", "URL"])
         writer.writerows(rows)
 
     print("Saved", len(rows), "rows to", filepath)
