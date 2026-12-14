@@ -10,7 +10,7 @@ url = "https://shadowfox.in/"
 
 try:
     # ----- Download the page -----
-    response = requests.get(url, timeout=10)
+    response = requests.get(url, timeout=10) # (timeout=10) raises a Timeouterror 
     response.raise_for_status()
     print("Status code:", response.status_code)
 
@@ -69,4 +69,5 @@ except PermissionError:
 
 except Exception as e:
     print("Something unexpected went wrong:", e)
+
 
